@@ -1,0 +1,3 @@
+Feature engineering is especially important in forecasting problems. Calendar features such as month, day of week, and holiday indicators help the model learn repeating demand patterns. Lag features and rolling averages help the model use recent history to predict future values.
+
+In practical forecasting pipelines, teams often compare linear models with tree-based models such as random forest or gradient boosting. Evaluation should focus on regression metrics like RMSE and MAE, along with checking errors over time segments.
